@@ -1,0 +1,49 @@
+data:
+  image_size: 224
+  max_text_length: 128
+  missing_image_prob: 0.05
+  missing_ocr_prob: 0.1
+  missing_text_prob: 0.4
+  test_split: 0.15
+  train_split: 0.7
+  val_split: 0.15
+model:
+  classifier_dropout_1: 0.3
+  classifier_dropout_2: 0.2
+  dropout: 0.1
+  feedforward_dim: 2048
+  freeze_encoder_layers: 4
+  freeze_text_encoder_completely: true
+  hidden_dim: 768
+  num_classes: 2
+  transformer_heads: 8
+  transformer_layers: 6
+  use_gradient_checkpointing: false
+  use_torch_compile: false
+paths:
+  checkpoint_dir: checkpoints/
+  data_csv: data/dataset.csv
+  ocr_cache: data/ocr_cache.json
+  results_dir: results/
+training:
+  batch_size: 32
+  class_weight_auto: true
+  contrastive_temperature: 0.07
+  early_stopping_patience: 3
+  focal_loss_gamma: 2.0
+  fp16: true
+  grad_accumulation_steps: 2
+  hard_negative_confidence_threshold: 0.85
+  learning_rate: 1.0e-05
+  max_grad_norm: 1.0
+  modality_entropy_weight: 0.05
+  num_workers: 0
+  phase1_epochs: 5
+  phase2_epochs: 10
+  phase3_epochs: 3
+  warmup_steps: 1000
+  weight_decay: 0.01
+wandb:
+  entity: null
+  log_interval: 50
+  project: hatemm

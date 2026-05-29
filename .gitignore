@@ -1,0 +1,14 @@
+# Environments
+venv/
+env/
+__pycache__/
+
+# Datasets
+data/
+
+# Model Checkpoints (Too big for GitHub)
+checkpoints/*.pt
+*.pth
+
+# OS generated files
+.DS_Store

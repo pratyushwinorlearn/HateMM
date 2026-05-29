@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+ Not Hateful       0.83      0.70      0.76     16928
+     Hateful       0.38      0.57      0.46      5546
+
+    accuracy                           0.66     22474
+   macro avg       0.61      0.63      0.61     22474
+weighted avg       0.72      0.66      0.68     22474

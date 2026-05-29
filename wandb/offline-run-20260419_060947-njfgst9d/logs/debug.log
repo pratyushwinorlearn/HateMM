@@ -1,0 +1,23 @@
+2026-04-19 06:09:47,232 INFO    MainThread:27536 [wandb_setup.py:_flush():81] Current SDK version is 0.25.1
+2026-04-19 06:09:47,233 INFO    MainThread:27536 [wandb_setup.py:_flush():81] Configure stats pid to 27536
+2026-04-19 06:09:47,233 INFO    MainThread:27536 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-04-19 06:09:47,233 INFO    MainThread:27536 [wandb_init.py:setup_run_log_directory():717] Logging user logs to C:\Users\praty\OneDrive\Desktop\Projects\hatemm\wandb\offline-run-20260419_060947-njfgst9d\logs\debug.log
+2026-04-19 06:09:47,233 INFO    MainThread:27536 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to C:\Users\praty\OneDrive\Desktop\Projects\hatemm\wandb\offline-run-20260419_060947-njfgst9d\logs\debug-internal.log
+2026-04-19 06:09:47,233 INFO    MainThread:27536 [wandb_init.py:init():844] calling init triggers
+2026-04-19 06:09:47,234 INFO    MainThread:27536 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'data': {'image_size': 224, 'max_text_length': 128, 'missing_image_prob': 0.05, 'missing_ocr_prob': 0.1, 'missing_text_prob': 0.05, 'test_split': 0.15, 'train_split': 0.7, 'val_split': 0.15}, 'model': {'classifier_dropout_1': 0.3, 'classifier_dropout_2': 0.2, 'dropout': 0.1, 'feedforward_dim': 2048, 'freeze_encoder_layers': 8, 'hidden_dim': 768, 'num_classes': 2, 'transformer_heads': 8, 'transformer_layers': 6, 'use_gradient_checkpointing': False, 'use_torch_compile': False}, 'training': {'batch_size': 32, 'contrastive_temperature': 0.07, 'early_stopping_patience': 5, 'focal_loss_gamma': 2.0, 'fp16': True, 'grad_accumulation_steps': 2, 'hard_negative_confidence_threshold': 0.7, 'learning_rate': '5e-6', 'max_grad_norm': 1.0, 'modality_entropy_weight': 0.3, 'num_workers': 2, 'phase1_epochs': 5, 'phase2_epochs': 25, 'phase3_epochs': 5, 'warmup_steps': 1000, 'weight_decay': 0.01, 'class_weight_auto': True}, 'paths': {'checkpoint_dir': 'checkpoints/', 'data_csv': 'data/dataset.csv', 'ocr_cache': 'data/ocr_cache.json', 'results_dir': 'results/'}, 'wandb': {'entity': None, 'log_interval': 50, 'project': 'hatemm'}, '_wandb': {}}
+2026-04-19 06:09:47,234 INFO    MainThread:27536 [wandb_init.py:init():892] starting backend
+2026-04-19 06:09:49,587 INFO    MainThread:27536 [wandb_init.py:init():895] sending inform_init request
+2026-04-19 06:09:49,626 INFO    MainThread:27536 [wandb_init.py:init():903] backend started and connected
+2026-04-19 06:09:49,627 INFO    MainThread:27536 [wandb_init.py:init():973] updated telemetry
+2026-04-19 06:09:49,629 INFO    MainThread:27536 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-04-19 06:09:50,032 INFO    MainThread:27536 [wandb_init.py:init():1042] starting run threads in backend
+2026-04-19 06:09:50,120 INFO    MainThread:27536 [wandb_run.py:_console_start():2524] atexit reg
+2026-04-19 06:09:50,120 INFO    MainThread:27536 [wandb_run.py:_redirect():2373] redirect: wrap_raw
+2026-04-19 06:09:50,120 INFO    MainThread:27536 [wandb_run.py:_redirect():2442] Wrapping output streams.
+2026-04-19 06:09:50,120 INFO    MainThread:27536 [wandb_run.py:_redirect():2465] Redirects installed.
+2026-04-19 06:09:50,125 INFO    MainThread:27536 [wandb_init.py:init():1082] run started, returning control to user process
+2026-04-19 09:45:07,795 INFO    MainThread:27536 [wandb_run.py:_finish():2291] finishing run hatemm/njfgst9d
+2026-04-19 09:45:07,797 INFO    MainThread:27536 [wandb_run.py:_atexit_cleanup():2490] got exitcode: 0
+2026-04-19 09:45:07,799 INFO    MainThread:27536 [wandb_run.py:_restore():2472] restore
+2026-04-19 09:45:07,799 INFO    MainThread:27536 [wandb_run.py:_restore():2478] restore done

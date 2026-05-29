@@ -1,0 +1,49 @@
+2026-04-19 18:21:35,788 INFO    MainThread:24020 [wandb_setup.py:_flush():81] Current SDK version is 0.25.1
+2026-04-19 18:21:35,788 INFO    MainThread:24020 [wandb_setup.py:_flush():81] Configure stats pid to 24020
+2026-04-19 18:21:35,788 INFO    MainThread:24020 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-04-19 18:21:35,788 INFO    MainThread:24020 [wandb_init.py:setup_run_log_directory():717] Logging user logs to C:\Users\praty\OneDrive\Desktop\Projects\hatemm\wandb\offline-run-20260419_182135-11xpk8x3\logs\debug.log
+2026-04-19 18:21:35,788 INFO    MainThread:24020 [wandb_init.py:setup_run_log_directory():718] Logging internal logs to C:\Users\praty\OneDrive\Desktop\Projects\hatemm\wandb\offline-run-20260419_182135-11xpk8x3\logs\debug-internal.log
+2026-04-19 18:21:35,788 INFO    MainThread:24020 [wandb_init.py:init():844] calling init triggers
+2026-04-19 18:21:35,788 INFO    MainThread:24020 [wandb_init.py:init():849] wandb.init called with sweep_config: {}
+config: {'data': {'image_size': 224, 'max_text_length': 128, 'missing_image_prob': 0.05, 'missing_ocr_prob': 0.1, 'missing_text_prob': 0.05, 'test_split': 0.15, 'train_split': 0.7, 'val_split': 0.15}, 'model': {'classifier_dropout_1': 0.3, 'classifier_dropout_2': 0.2, 'dropout': 0.1, 'feedforward_dim': 2048, 'freeze_encoder_layers': 4, 'hidden_dim': 768, 'num_classes': 2, 'transformer_heads': 8, 'transformer_layers': 6, 'use_gradient_checkpointing': False, 'use_torch_compile': False}, 'training': {'batch_size': 32, 'contrastive_temperature': 0.07, 'early_stopping_patience': 5, 'focal_loss_gamma': 3.0, 'fp16': True, 'grad_accumulation_steps': 2, 'hard_negative_confidence_threshold': 0.9, 'learning_rate': '5e-6', 'max_grad_norm': 1.0, 'modality_entropy_weight': 0.3, 'num_workers': 2, 'phase1_epochs': 5, 'phase2_epochs': 25, 'phase3_epochs': 5, 'warmup_steps': 1000, 'weight_decay': 0.01, 'class_weight_auto': True}, 'paths': {'checkpoint_dir': 'checkpoints/', 'data_csv': 'data/dataset.csv', 'ocr_cache': 'data/ocr_cache.json', 'results_dir': 'results/'}, 'wandb': {'entity': None, 'log_interval': 50, 'project': 'hatemm'}, '_wandb': {}}
+2026-04-19 18:21:35,788 INFO    MainThread:24020 [wandb_init.py:init():892] starting backend
+2026-04-19 18:21:38,091 INFO    MainThread:24020 [wandb_init.py:init():895] sending inform_init request
+2026-04-19 18:21:38,127 INFO    MainThread:24020 [wandb_init.py:init():903] backend started and connected
+2026-04-19 18:21:38,128 INFO    MainThread:24020 [wandb_init.py:init():973] updated telemetry
+2026-04-19 18:21:38,130 INFO    MainThread:24020 [wandb_init.py:init():997] communicating run to backend with 90.0 second timeout
+2026-04-19 18:21:38,246 INFO    MainThread:24020 [wandb_init.py:init():1042] starting run threads in backend
+2026-04-19 18:21:38,316 INFO    MainThread:24020 [wandb_run.py:_console_start():2524] atexit reg
+2026-04-19 18:21:38,317 INFO    MainThread:24020 [wandb_run.py:_redirect():2373] redirect: wrap_raw
+2026-04-19 18:21:38,317 INFO    MainThread:24020 [wandb_run.py:_redirect():2442] Wrapping output streams.
+2026-04-19 18:21:38,317 INFO    MainThread:24020 [wandb_run.py:_redirect():2465] Redirects installed.
+2026-04-19 18:21:38,319 INFO    MainThread:24020 [wandb_init.py:init():1082] run started, returning control to user process
+2026-04-19 20:00:23,871 ERROR   wandb-AsyncioManager-main:24020 [service_client.py:_forward_responses():131] Error reading server response.
+Traceback (most recent call last):
+  File "C:\Users\praty\AppData\Local\Programs\Python\Python312\Lib\asyncio\windows_events.py", line 462, in finish_socket_func
+    return ov.getresult()
+           ^^^^^^^^^^^^^^
+OSError: [WinError 64] The specified network name is no longer available
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\praty\OneDrive\Desktop\Projects\hatemm\venv\Lib\site-packages\wandb\sdk\lib\service\service_client.py", line 127, in _forward_responses
+    while response := await self._read_server_response():
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\praty\OneDrive\Desktop\Projects\hatemm\venv\Lib\site-packages\wandb\sdk\lib\service\service_client.py", line 141, in _read_server_response
+    header = await self._reader.readexactly(_HEADER_BYTE_INT_LEN)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\praty\AppData\Local\Programs\Python\Python312\Lib\asyncio\streams.py", line 752, in readexactly
+    await self._wait_for_data('readexactly')
+  File "C:\Users\praty\AppData\Local\Programs\Python\Python312\Lib\asyncio\streams.py", line 545, in _wait_for_data
+    await self._waiter
+  File "C:\Users\praty\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 286, in _loop_reading
+    length = fut.result()
+             ^^^^^^^^^^^^
+  File "C:\Users\praty\AppData\Local\Programs\Python\Python312\Lib\asyncio\windows_events.py", line 803, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\praty\AppData\Local\Programs\Python\Python312\Lib\asyncio\windows_events.py", line 466, in finish_socket_func
+    raise ConnectionResetError(*exc.args)
+ConnectionResetError: [WinError 64] The specified network name is no longer available
+2026-04-19 20:00:24,134 INFO    wandb-AsyncioManager-main:24020 [mailbox.py:close():155] Closing mailbox, abandoning 0 handles.
